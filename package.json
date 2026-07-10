@@ -1,0 +1,20 @@
+{
+  "name": "cursor_api_assessment",
+  "version": "1.0.0",
+  "description": "Cypress API tests for Mageplaza OSC Ultimate Demo — registration and login",
+  "main": "index.js",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test:api": "cypress run --browser chrome --spec \"cypress/e2e/api/**/*.cy.js\"",
+    "test:registration": "cypress run --browser chrome --spec \"cypress/e2e/api/registration.cy.js\"",
+    "test:login": "cypress run --browser chrome --spec \"cypress/e2e/api/login.cy.js\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^15.18.1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "validCustomer": {
+    "customer": {
+      "firstname": "Jane",
+      "lastname": "Doe",
+      "storeId": 1
+    },
+    "password": "Test@123456"
+  },
+  "invalidCustomer": {
+    "customer": {
+      "email": "not-an-email",
+      "firstname": "",
+      "lastname": "",
+      "storeId": 1
+    },
+    "password": "weak"
+  }
+}
